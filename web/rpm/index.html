@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>osctrl packages for RHEL and Fedora</title></head>
+<body>
+<h1>osctrl dnf repository</h1>
+<p>RHEL, Rocky Linux and AlmaLinux 8 and later, and Fedora, x86_64 and aarch64.</p>
+<pre>
+sudo curl -fsSL -o /etc/yum.repos.d/osctrl.repo https://packages.osctrl.net/rpm/osctrl.repo
+sudo dnf install osctrl-tls osctrl-api osctrl-cli osctrl-frontend
+</pre>
+<p>Signing key fingerprint: <code>11F47976E28E178982740E2F902F7518773439A8</code></p>
+<p>See <a href="https://docs.osctrl.net">docs.osctrl.net</a> and
+<a href="https://github.com/jmpsec/osctrl">github.com/jmpsec/osctrl</a>.</p>
+</body>
+</html>
