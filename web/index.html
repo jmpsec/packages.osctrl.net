@@ -3,7 +3,17 @@
 <head><meta charset="utf-8"><title>osctrl packages</title></head>
 <body>
 <h1>osctrl APT repository</h1>
-<p>Coming soon: Debian and Ubuntu packages for <a href="https://osctrl.net">osctrl</a>.</p>
-<p>Until then, download packages from <a href="https://github.com/jmpsec/osctrl/releases">GitHub Releases</a>.</p>
+<p>Debian 12 and later and Ubuntu 22.04 and later, amd64 and arm64.</p>
+<pre>
+sudo install -d -m 0755 /etc/apt/keyrings
+sudo curl -fsSL -o /etc/apt/keyrings/osctrl.gpg https://packages.osctrl.net/osctrl.gpg
+sudo curl -fsSL -o /etc/apt/sources.list.d/osctrl.sources https://packages.osctrl.net/osctrl.sources
+sudo apt-get update
+sudo apt-get install osctrl-tls osctrl-api osctrl-cli osctrl-frontend
+</pre>
+<p>Signing key fingerprint: <code>65BCBECF245E32211E85E34963F8630C70B589C1</code></p>
+<p>Arch Linux: see <a href="arch/">arch/</a>. RHEL and Fedora: see <a href="rpm/">rpm/</a>.</p>
+<p>See <a href="https://docs.osctrl.net">docs.osctrl.net</a> and
+<a href="https://github.com/jmpsec/osctrl">github.com/jmpsec/osctrl</a>.</p>
 </body>
 </html>

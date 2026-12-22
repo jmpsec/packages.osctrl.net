@@ -1,0 +1,20 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 09:08:56 +0000
+Description: osctrl packages
+Label: osctrl
+Origin: osctrl
+Suite: stable
+MD5Sum:
+ b1e8e84669923b39841e3d31e1b60992             3741 main/binary-amd64/Packages
+ afaf00f61af1611705908bf1f86c7b3a             3740 main/binary-arm64/Packages
+SHA1:
+ a7aea944b0c168d4312717526714bf6a3ed57716             3741 main/binary-amd64/Packages
+ 759bc451024ad3a5896151fe1934a4b0c92e495f             3740 main/binary-arm64/Packages
+SHA256:
+ 5d6ace3018b45d765db09b5b18cb4964171482b757c745215ea0be1506292c3b             3741 main/binary-amd64/Packages
+ 43f3d51b53f58818eeb8a30ff2a5b69e956e2c3fa9568cf4054f53a723f5b716             3740 main/binary-arm64/Packages
+SHA512:
+ accf2998ae6a66f05fbb45d0fc9be0688a76e67148af04fc25c72719c64e49bf906829d233f8f52bd220560c8304ee556202c407cdcf45fd1576b16793738780             3741 main/binary-amd64/Packages
+ 38cbc6919206c3fd866c05d550eaa5cbe8294d3aa3fcc4981d01c4e718ae2114a0761b60f3045191baa6bbe8330c5439ce91aa9dda185616cfe569315644039c             3740 main/binary-arm64/Packages

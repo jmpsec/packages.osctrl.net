@@ -1,0 +1,97 @@
+Package: osctrl-api
+Architecture: amd64
+Version: 0.7.2
+Priority: optional
+Maintainer: jmpsec/osctrl
+Installed-Size: 74066
+Recommends: postgresql, redis-server | valkey-server
+Suggests: osquery
+Filename: pool/v0.7.2/osctrl-api_0.7.2_linux_amd64.deb
+Size: 21725962
+MD5sum: 6910055e02670a34894712fc46372fa2
+SHA1: 0e56dab79e8fd1bc20ecc9e45698cf49b2bf91f0
+SHA256: af59f6049370adfb73d8bdb53510c507307f70b48824e17b5fad40bbf524df26
+SHA512: c8dee9ef3b550367e94749d666c844c80fe56154adfd694e25131dbb11ac4030937f0c52b4c8909035543ff770719f8d18e9b75209cd4fe907d6822ba805a602
+Homepage: https://github.com/jmpsec/osctrl
+Description: osctrl API component
+
+Package: osctrl-cli
+Architecture: amd64
+Version: 0.7.2
+Priority: optional
+Maintainer: jmpsec/osctrl
+Installed-Size: 59940
+Filename: pool/v0.7.2/osctrl-cli_0.7.2_linux_amd64.deb
+Size: 19161282
+MD5sum: 002dfbc4de5ac8e20e3c9203ccfed919
+SHA1: 5a9aa6cf81246fd93855d6d9c38bed824b157a6e
+SHA256: afa2b95ea3979ffe3c5a7eb63d53dd9b6db08d77b95f7b06a98549d8d30691ce
+SHA512: d71e10e60fe098a32e8ce1bb4930265f70a19dadd770665b91cc15615377132ac6959342b3c3dbeb6162d5384bf53b0ac7f820dfe94afe454820a1b8f2e715ea
+Homepage: https://github.com/jmpsec/osctrl
+Description: osctrl CLI component
+
+Package: osctrl-frontend
+Architecture: all
+Version: 0.7.2
+Priority: optional
+Maintainer: jmpsec/osctrl
+Installed-Size: 27798
+Depends: nginx
+Filename: pool/v0.7.2/osctrl-frontend_0.7.2_linux_all.deb
+Size: 7342474
+MD5sum: 638645b5a1ad5a797747d7b947a633e5
+SHA1: 6e1c238a347d92e5c6abceaa098b51976dd5f994
+SHA256: 296185e45be68834508cc77961c607985e33eb1e5c0f1c7dbe283ba06d38f847
+SHA512: fc1b0ab8366bdd497e1a5fa79089e98377475d3f95ab4baca4e1ff50ac62a8e10b21bef7449f3c65388a18ad1b3f45c1e7ccddd7668c0d0a41b3219f05a534e4
+Homepage: https://github.com/jmpsec/osctrl
+Description: osctrl web UI (React bundle served by nginx)
+
+Package: osctrl-mcp
+Architecture: amd64
+Version: 0.7.2
+Priority: optional
+Maintainer: jmpsec/osctrl
+Installed-Size: 29068
+Filename: pool/v0.7.2/osctrl-mcp_0.7.2_linux_amd64.deb
+Size: 10404466
+MD5sum: b8f4b18151669834173d475f1880aefd
+SHA1: d6f11abea3527451e5ec5f10540a691a98b26b76
+SHA256: 01085aeb19a123d9b16bfacfb6b2afb1b16519fe9db8bb1a3f6f15b0909bf5b6
+SHA512: e8f8c5ae1b7b75a1929afee77a673ec9742c77d32a84f9560eacff7915535c27025f0d7f44b7e232234061b8cc62bb5e7ff6c9bb90c66dd65e3832e892664889
+Homepage: https://github.com/jmpsec/osctrl
+Description: osctrl MCP stdio server
+
+Package: osctrl-tls
+Architecture: amd64
+Version: 0.7.2
+Priority: optional
+Maintainer: jmpsec/osctrl
+Installed-Size: 58397
+Recommends: postgresql, redis-server | valkey-server
+Suggests: osquery
+Filename: pool/v0.7.2/osctrl-tls_0.7.2_linux_amd64.deb
+Size: 18547792
+MD5sum: 78bd31170fdbfa4604c173b06999b2f0
+SHA1: 54b31a53305ef74058aa558ef5f35c38ca70edd8
+SHA256: 081df09a1a5b12178429ee80f509e0095162909beb139fc6d411dcbc887075a4
+SHA512: 1700aac91b305e989382ac57197d6425824523fa593a67755ed2a8584a46c02af38ddc3e8dce5904b24e47e96cc4dbd6fd4d9ecc5b662789cc542571add6ce89
+Homepage: https://github.com/jmpsec/osctrl
+Description: osctrl TLS component
+
+Package: osctrl
+Architecture: all
+Version: 0.7.2
+Priority: optional
+Maintainer: jmpsec/osctrl
+Installed-Size: 11
+Depends: osctrl-tls, osctrl-api, osctrl-cli, osctrl-frontend, postgresql, redis-server | valkey-server, nginx, openssl
+Suggests: osquery
+Filename: pool/v0.7.2/osctrl_0.7.2_linux_all.deb
+Size: 6420
+MD5sum: 9e3580c024f8beb85a56721a78590dc9
+SHA1: 32ad403a1d47e206c51a427fdbc59ca5889df431
+SHA256: b69a8be04b596e2ec471f46d52121fc35d9271b2e968a198179c2ffe0b0eec9f
+SHA512: dbcd6c0921607fa39d04a68a59c74c70e3dfec7cf61f62c7dc78bd3dde89abcc515c6e74e6367d260ca497c4f984ef9619cbc06452dd9a074a558ee1768d9b12
+Homepage: https://github.com/jmpsec/osctrl
+Description: osctrl on one machine, set up by osctrl.target
+
