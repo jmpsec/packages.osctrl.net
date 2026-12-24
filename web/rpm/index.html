@@ -1,15 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><title>osctrl packages for RHEL and Fedora</title></head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Install osctrl on RHEL and Fedora</title>
+  <meta name="description" content="Signed dnf repository with the osctrl packages for RHEL, Rocky Linux, AlmaLinux and Fedora, x86_64 and aarch64.">
+  <link rel="canonical" href="https://packages.osctrl.net/rpm/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css?v=3">
+</head>
 <body>
-<h1>osctrl dnf repository</h1>
-<p>RHEL, Rocky Linux and AlmaLinux 8 and later, and Fedora, x86_64 and aarch64.</p>
-<pre>
-sudo curl -fsSL -o /etc/yum.repos.d/osctrl.repo https://packages.osctrl.net/rpm/osctrl.repo
-sudo dnf install osctrl-tls osctrl-api osctrl-cli osctrl-frontend
-</pre>
-<p>Signing key fingerprint: <code>11F47976E28E178982740E2F902F7518773439A8</code></p>
-<p>See <a href="https://docs.osctrl.net">docs.osctrl.net</a> and
-<a href="https://github.com/jmpsec/osctrl">github.com/jmpsec/osctrl</a>.</p>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-logo" href="/"><img src="/assets/osctrl-logo-dark.png" alt="" width="32" height="32">osctrl packages</a>
+    <div class="nav-links">
+      <a href="https://osctrl.net">osctrl.net</a>
+      <a href="https://docs.osctrl.net" target="_blank" rel="noopener">Docs</a>
+      <a class="nav-cta" href="https://github.com/jmpsec/osctrl" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>Install osctrl on RHEL and Fedora</h1>
+    <p>Signed dnf repository for RHEL, Rocky Linux and AlmaLinux 8 and later, and Fedora, on x86_64 and aarch64. Updates arrive with <code class="inline">dnf upgrade</code>.</p>
+    <nav class="hero-actions" aria-label="Distribution">
+      <a class="btn btn-ghost" href="/" style="gap: 8px;"><svg width="18" height="18" fill="currentColor" aria-hidden="true"><use href="/assets/distros.svg#debian"/></svg> Debian &amp; <svg width="18" height="18" fill="currentColor" aria-hidden="true"><use href="/assets/distros.svg#ubuntu"/></svg> Ubuntu</a>
+      <a class="btn btn-primary" href="/rpm/" aria-current="page" style="gap: 8px;"><svg width="18" height="18" fill="currentColor" aria-hidden="true"><use href="/assets/distros.svg#redhat"/></svg> RHEL &amp; <svg width="18" height="18" fill="currentColor" aria-hidden="true"><use href="/assets/distros.svg#fedora"/></svg> Fedora</a>
+      <a class="btn btn-ghost" href="/arch/" style="gap: 8px;"><svg width="18" height="18" fill="currentColor" aria-hidden="true"><use href="/assets/distros.svg#archlinux"/></svg> Arch Linux</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="wrap prose">
+    <h2 style="margin-top: 0;">Add the repository</h2>
+<pre class="code">sudo curl -fsSL -o /etc/yum.repos.d/osctrl.repo https://packages.osctrl.net/rpm/osctrl.repo</pre>
+    <h2>Install the packages</h2>
+<pre class="code">sudo dnf install osctrl-tls osctrl-api osctrl-cli osctrl-frontend</pre>
+  </div>
+  <div class="wrap">
+    <div class="grid grid-2" style="margin-top: 40px;">
+      <div class="card">
+        <h3>Signing key fingerprint</h3>
+        <p><code class="inline" style="overflow-wrap: anywhere;">11F47976E28E178982740E2F902F7518773439A8</code></p>
+        <p style="margin-top: 10px;">Files: <a href="/rpm/osctrl.asc">osctrl.asc</a> and <a href="/rpm/osctrl.repo">osctrl.repo</a>.</p>
+      </div>
+      <div class="card">
+        <h3>After installing</h3>
+        <p>Review the configuration before you start the services. The <a href="https://docs.osctrl.net/deployment/" target="_blank" rel="noopener">deployment docs</a> cover it, and every version is on <a href="https://github.com/jmpsec/osctrl/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="/assets/osctrl-logo-dark.png" alt="osctrl" width="40" height="40">
+        <p>Fast and efficient osquery management. Open source, MIT licensed.</p>
+      </div>
+      <div>
+        <h4>Packages</h4>
+        <ul>
+          <li><a href="/">Debian &amp; Ubuntu</a></li>
+          <li><a href="/rpm/">RHEL &amp; Fedora</a></li>
+          <li><a href="/arch/">Arch Linux</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Documentation</h4>
+        <ul>
+          <li><a href="https://docs.osctrl.net" target="_blank" rel="noopener">docs.osctrl.net</a></li>
+          <li><a href="https://docs.osctrl.net/deployment/" target="_blank" rel="noopener">Deployment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://github.com/jmpsec/osctrl" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://github.com/jmpsec/osctrl/issues" target="_blank" rel="noopener">Issues</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© osctrl project · MIT License</span>
+      <span>Built on <a href="https://osquery.io" target="_blank" rel="noopener">osquery</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js?v=3" defer></script>
 </body>
 </html>
