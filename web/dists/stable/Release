@@ -1,20 +1,20 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Tue, 22 Dec 2026 09:08:56 +0000
+Date: Thu, 31 Dec 2026 16:41:23 +0000
 Description: osctrl packages
 Label: osctrl
 Origin: osctrl
 Suite: stable
 MD5Sum:
- b1e8e84669923b39841e3d31e1b60992             3741 main/binary-amd64/Packages
- afaf00f61af1611705908bf1f86c7b3a             3740 main/binary-arm64/Packages
+ 7112adc15ef15b34eb7f57e0cacecd6d             7482 main/binary-amd64/Packages
+ e2a7d488f94e856c7e529bf77231c0f3             7481 main/binary-arm64/Packages
 SHA1:
- a7aea944b0c168d4312717526714bf6a3ed57716             3741 main/binary-amd64/Packages
- 759bc451024ad3a5896151fe1934a4b0c92e495f             3740 main/binary-arm64/Packages
+ 73499a7684c07f131863653990b233a1179d094c             7482 main/binary-amd64/Packages
+ 0aea04f16847b882cd523dfa6da3ac676e70c734             7481 main/binary-arm64/Packages
 SHA256:
- 5d6ace3018b45d765db09b5b18cb4964171482b757c745215ea0be1506292c3b             3741 main/binary-amd64/Packages
- 43f3d51b53f58818eeb8a30ff2a5b69e956e2c3fa9568cf4054f53a723f5b716             3740 main/binary-arm64/Packages
+ df172377776866b71beed2b33e0f93a18096193c19a21128b27e66c845760b5a             7482 main/binary-amd64/Packages
+ 7bbbdc161433606f095e17f2f557adf0fee531800e67f4958b8e86d291b53f0b             7481 main/binary-arm64/Packages
 SHA512:
- accf2998ae6a66f05fbb45d0fc9be0688a76e67148af04fc25c72719c64e49bf906829d233f8f52bd220560c8304ee556202c407cdcf45fd1576b16793738780             3741 main/binary-amd64/Packages
- 38cbc6919206c3fd866c05d550eaa5cbe8294d3aa3fcc4981d01c4e718ae2114a0761b60f3045191baa6bbe8330c5439ce91aa9dda185616cfe569315644039c             3740 main/binary-arm64/Packages
+ 201eb87bc845044bb21fb9f26c7a14aae0ef5f0ab50a469f9d14f6e07664e0f7f984973d9449bfa159ba1fa56bec8943550f144efec359ecf7ee8dcbf7587be7             7482 main/binary-amd64/Packages
+ f387d1688bf44ba9ce39b83f2e808eb227155a3389d1c1126e63f9f91fe5f406e0171bc9295e3c9605aa5e5c5c22d0544e184278a7eead88f6d02172361c1395             7481 main/binary-arm64/Packages
