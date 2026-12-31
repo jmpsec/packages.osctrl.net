@@ -62,6 +62,20 @@ printf '[osctrl]\nSigLevel = Required\nServer = https://packages.osctrl.net/arch
   </div>
 </section>
 
+<section id="osctrld" class="alt" style="scroll-margin-top: 40px;">
+  <div class="wrap prose">
+    <h2 style="margin-top: 0;">Install osctrld</h2>
+    <p><a href="https://github.com/jmpsec/osctrld" target="_blank" rel="noopener">osctrld</a> is the daemon for the machines that run osquery. It has its own repository, signed with the same key.</p>
+<pre class="code">curl -fsSL -o /tmp/osctrld.asc https://packages.osctrl.net/osctrld/arch/osctrld.asc
+sudo pacman-key --add /tmp/osctrld.asc
+sudo pacman-key --lsign-key 65BCBECF245E32211E85E34963F8630C70B589C1
+printf '[osctrld]\nSigLevel = Required\nServer = https://packages.osctrl.net/osctrld/arch/$arch\n' | sudo tee -a /etc/pacman.conf
+sudo pacman -Syu osctrld</pre>
+    <p style="margin-top: 14px;">Set the osctrl URL, environment and secret in <code class="inline">/etc/osctrld/osctrld.yaml</code>, then start the service:</p>
+<pre class="code">sudo systemctl enable --now osctrld</pre>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="footer-inner">
