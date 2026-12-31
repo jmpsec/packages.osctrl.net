@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>osctrld packages for Arch Linux</title></head>
+<body>
+<h1>osctrld pacman repository</h1>
+<p>Arch Linux, x86_64 and aarch64. The latest release only; <code>pacman -Syu</code> keeps it current.</p>
+<pre>
+curl -fsSL -o /tmp/osctrld.asc https://packages.osctrl.net/osctrld/arch/osctrld.asc
+sudo pacman-key --add /tmp/osctrld.asc
+sudo pacman-key --lsign-key 65BCBECF245E32211E85E34963F8630C70B589C1
+printf '[osctrld]\nSigLevel = Required\nServer = https://packages.osctrl.net/osctrld/arch/$arch\n' | sudo tee -a /etc/pacman.conf
+sudo pacman -Syu osctrld
+</pre>
+<p>Signing key fingerprint: <code>65BCBECF245E32211E85E34963F8630C70B589C1</code></p>
+</body>
+</html>
