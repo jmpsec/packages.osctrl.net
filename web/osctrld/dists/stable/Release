@@ -1,0 +1,20 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 09:06:51 +0000
+Description: osctrld packages
+Label: osctrld
+Origin: osctrld
+Suite: stable
+MD5Sum:
+ 45e73b14e53842ec510ea53cdae7ca0d              623 main/binary-amd64/Packages
+ 05372b3dccfef0473737b7df42222df0              623 main/binary-arm64/Packages
+SHA1:
+ f366db344d8dbdd1a70eb2bd04e15be4e457de10              623 main/binary-amd64/Packages
+ 521501d9defaf5cbd698c8621d314235f4168373              623 main/binary-arm64/Packages
+SHA256:
+ 522a8f5686548f5c931887b94fd6a5e6bc6bb130371205065da151bbf46d6828              623 main/binary-amd64/Packages
+ 141a9751b02debfb0c2978f03bf31c19725cc5b2fac9ebbac04f2e849cac80d1              623 main/binary-arm64/Packages
+SHA512:
+ ddc0654e6387d3c35a7392f46b6893507b7903e1f4ef0f643a2b18aa3d4f6ba53f728bb5525ec056a36f927c0bca1823d6c2936b09264be9e4cbd4a012ffd59d              623 main/binary-amd64/Packages
+ 4387b9e434fd0852fcad7478e36dc3ff181f984ad1498788a852351ac7c45e611573425b7e9e0b444a5cfc469b392b50317e4a3a3aa578627d5d0d891efdec36              623 main/binary-arm64/Packages

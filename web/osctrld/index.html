@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>osctrld packages</title></head>
+<body>
+<h1>osctrld packages</h1>
+<h2>Debian 12+ and Ubuntu 22.04+, amd64 and arm64</h2>
+<pre>
+sudo install -d -m 0755 /etc/apt/keyrings
+sudo curl -fsSL -o /etc/apt/keyrings/osctrld.gpg https://packages.osctrl.net/osctrld/osctrld.gpg
+sudo curl -fsSL -o /etc/apt/sources.list.d/osctrld.sources https://packages.osctrl.net/osctrld/osctrld.sources
+sudo apt-get update
+sudo apt-get install osctrld
+</pre>
+<p>Signing key fingerprint: <code>65BCBECF245E32211E85E34963F8630C70B589C1</code></p>
+<p>RHEL, Rocky Linux, AlmaLinux 8+ and Fedora: see <a href="rpm/">rpm/</a>. Arch Linux: see <a href="arch/">arch/</a>.</p>
+<p>See <a href="https://github.com/jmpsec/osctrld">github.com/jmpsec/osctrld</a>.</p>
+</body>
+</html>

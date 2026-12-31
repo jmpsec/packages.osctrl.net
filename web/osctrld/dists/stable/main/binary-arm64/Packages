@@ -1,0 +1,15 @@
+Package: osctrld
+Architecture: arm64
+Version: 1.1.3
+Priority: optional
+Maintainer: Javier Marcos <javier@jmpsec.com>
+Installed-Size: 10369
+Filename: pool/v1.1.3/osctrld_1.1.3_linux_arm64.deb
+Size: 4240388
+MD5sum: 40f12f48517aea94896b73ccfc394b73
+SHA1: 8d84d66434341c75154b0d949821fb50757a2703
+SHA256: 76563c3651e7c82b805e51e0579e36e677e0206412af47a43597fb9f61f52259
+SHA512: c47efc5eb88a10f5280dd83d970ec49da04ba0d5e1a907a1666fed9f09b6944d1870e5688ba0e99fc13f97d4264c166e79e73914432de6d764577e6460c48697
+Homepage: https://github.com/jmpsec/osctrld
+Description: Daemon for osctrl, the fast and efficient osquery management.
+
